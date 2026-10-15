@@ -1,8 +1,8 @@
 ### Hola todos 👋
 
-Tengo 18 años y soy de Chile, actualmente me dedico a portar EDK2 (UEFI) a celulares y tablets y crear Sistemas Operativos para celulares y tablets y crear juegos pero soy fan de real hasta la muerte (Anuel AA).
+Tengo 18 años, actualmente me dedico a portar EDK2 (UEFI) a celulares y tablets y crear Sistemas Operativos para celulares y tablets y crear juegos pero soy fan de real hasta la muerte (Anuel AA) y Bad Bunny.
 
-soy programador, hacker, gamer y pronto seré cantante de trap y reggaetón.
+soy programador, hacker, gamer y yo quiero ser piloto de avión.
 
 - 🔭 yo estoy trabajando en [edk2-goyavewifi](https://github.com/vizPilot/edk2-goyavewifi)
 
@@ -10,9 +10,9 @@ como me pueden encontrar?
  - me pueden encontrar en [Twitter](https://twitter.com/Vicente89114566), en [Discord](https://discord.gg/2qddUNgydg) o en [XDA](https://xdaforums.com/m/dodo-vi-c.9359473/)
 
 ### Hello everyone
-I'm 18 years old and from Chile. I currently work on porting EDK2 (UEFI) to phones and tablets, creating operating systems for phones and tablets, and creating games. I'm a fan of Real Hasta La Muerte (Anuel AA).
+I'm 18 years old. I currently work on porting EDK2 (UEFI) to phones and tablets, creating operating systems for phones and tablets, and creating games. I'm a fan of Real Hasta La Muerte (Anuel AA) and Bad Bunny.
 
-I'm a programmer, hacker, gamer, and soon-to-be trap and reggaeton singer.
+I'm a programmer, hacker, gamer, and i want to be a plane pilot.
  - 🔭 I’m currently working on [edk2-goyavewifi](https://github.com/vizPilot/edk2-goyavewifi)
 
 How can you find me?
