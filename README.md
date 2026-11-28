@@ -4,7 +4,7 @@ Tengo 18 años, actualmente me dedico a portar EDK2 (UEFI) a celulares y tablets
 
 soy programador, hacker, gamer y yo quiero ser piloto de avión.
 
-- 🔭 yo estoy trabajando en [edk2-goyavewifi](https://github.com/vizPilot/edk2-goyavewifi)
+- 🔭 yo estoy trabajando en [edk2-msm8226](https://github.com/vizPilot/edk2-msm8226)
 
 como me pueden encontrar?
  - me pueden encontrar en [Twitter](https://twitter.com/Vicente89114566), en [Discord](https://discord.gg/2qddUNgydg) o en [XDA](https://xdaforums.com/m/dodo-vi-c.9359473/)
@@ -13,7 +13,7 @@ como me pueden encontrar?
 I'm 18 years old. I currently work on porting EDK2 (UEFI) to phones and tablets, creating operating systems for phones and tablets, and creating games. I'm a fan of Real Hasta La Muerte (Anuel AA) and Bad Bunny.
 
 I'm a programmer, hacker, gamer, and i want to be a plane pilot.
- - 🔭 I’m currently working on [edk2-goyavewifi](https://github.com/vizPilot/edk2-goyavewifi)
+ - 🔭 I’m currently working on [edk2-msm8226](https://github.com/vizPilot/edk2-msm8226)
 
 How can you find me?
 - You can find me at [Twitter](https://twitter.com/Vicente89114566), [Discord](https://discord.gg/2qddUNgydg) or [XDA](https://xdaforums.com/m/dodo-vi-c.9359473/)
